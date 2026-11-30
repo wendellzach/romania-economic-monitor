@@ -19,6 +19,9 @@ EUROSTAT_API = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/d
 ECB_API = "https://data-api.ecb.europa.eu/service/data/"
 USER_AGENT = "romania-economic-monitor/1.0 (academic research dashboard)"
 
+# Public repository whose data/ folder the deployed app syncs from (see src/data_source.py).
+GITHUB_REPO = "wendellzach/romania-economic-monitor"
+
 # Display window starts in 2015; earlier observations are retrieved so that y/y growth and
 # trailing-12-month totals are fully defined from January 2015 onward.
 HISTORY_START_YEAR = 2013

@@ -8,7 +8,7 @@ from src.kpis import Kpi
 from src.styling import FLAG_SVG, RO_BLUE, RO_RED, RO_YELLOW
 
 
-def header(meta: dict) -> str:
+def header(meta: dict, source_label: str = "") -> str:
     ok = meta.get("last_successful_refresh_utc")
     attempted = meta.get("last_attempted_refresh_utc")
     status = meta.get("overall_status", "unknown")
@@ -23,7 +23,8 @@ def header(meta: dict) -> str:
       <div class="rem-title" role="heading" aria-level="1">Romania Economic Monitor</div>
       <div class="rem-subtitle">Macroeconomic Intelligence &amp; International Finance</div>
     </div>
-    <div class="rem-refresh">Data last refreshed successfully<br><b>{escape(fmt_utc(ok))}</b>{extra}</div>
+    <div class="rem-refresh">Data last refreshed successfully<br><b>{escape(fmt_utc(ok))}</b>{extra}
+    {f'<br><span title="Where this app instance reads its data from">Source: {escape(source_label)}</span>' if source_label else ''}</div>
   </div>
   <div class="rem-stripe"><span style="background:{RO_BLUE}"></span><span style="background:{RO_YELLOW}"></span>
   <span style="background:{RO_RED}"></span></div>

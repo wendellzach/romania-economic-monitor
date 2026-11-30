@@ -1,7 +1,8 @@
 """Romania Economic Monitor: Streamlit dashboard.
 
 Run locally:  streamlit run app.py
-Data are read from data/ (produced by scripts/refresh_data.py); the app never fabricates values.
+Data come from a working copy kept current by src/data_source.py (bundled data/, the GitHub
+repository's data/ updated daily by GitHub Actions, or a manual refresh). Values are never fabricated.
 """
 from __future__ import annotations
 
@@ -13,8 +14,8 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-from config import DATA_DIR, DISPLAY_START, SERIES, SERIES_BY_ID
-from src import charts
+from config import DISPLAY_START, SERIES, SERIES_BY_ID
+from src import charts, data_source
 from src.components import chart_footer, chart_heading, header, kpi_card, section, status_pill
 from src.data_loader import (Bundle, data_signature, fmt_period, fmt_utc, in_window, load_bundle, long_export,
                              preset_window)
@@ -34,19 +35,30 @@ def _load(data_dir: str, signature: str) -> Bundle:  # signature busts the cache
     return load_bundle(Path(data_dir))
 
 
-def get_bundle() -> Bundle:
-    return _load(str(DATA_DIR), data_signature(DATA_DIR))
+@st.cache_data(ttl=900, show_spinner=False)
+def _sync() -> dict:
+    """Check (at most every 15 minutes) whether the repository holds a newer data snapshot."""
+    return data_source.sync()
 
 
-b = get_bundle()
+sync_info = _sync()
+WORK = Path(sync_info["data_dir"])
+if not (WORK / "refresh_metadata.json").exists():  # temp folder was cleaned: rebuild the working copy
+    _sync.clear()
+    sync_info = _sync()
+    WORK = Path(sync_info["data_dir"])
+
+b = _load(str(WORK), data_signature(WORK))
 meta = b.meta
 today = datetime.now(timezone.utc).date()
+source_info = data_source.read_source(WORK)
 
-st.markdown(header(meta), unsafe_allow_html=True)
+st.markdown(header(meta, source_info.get("label", "")), unsafe_allow_html=True)
 if meta.get("overall_status") in ("partial", "failed"):
     failed = ", ".join(meta.get("failed_required_series", [])) or "derived tables"
-    st.warning(f"The latest refresh attempt ({fmt_utc(meta.get('last_attempted_refresh_utc'))}) was "
-               f"**{meta['overall_status']}**. Affected: {failed}. Their last validated data are shown; "
+    outcome = {"partial": "only partly succeeded", "failed": "failed"}[meta["overall_status"]]
+    st.warning(f"The latest refresh attempt ({fmt_utc(meta.get('last_attempted_refresh_utc'))}) "
+               f"**{outcome}**. Affected: {failed}. Their last validated data are shown; "
                "see the Verification & Refresh Status tab.", icon=":material/warning:")
 
 tab_overview, tab_method, tab_status = st.tabs(["Economic Overview", "Data & Methodology",
@@ -88,7 +100,7 @@ def radio(label: str, options: dict[str, str], key: str) -> str:
 
 # ================================================================ TAB 1: overview
 with tab_overview:
-    c1, c2, c3, c4 = st.columns([2.2, 2.4, 1.6, 1.4], vertical_alignment="bottom")
+    c1, c2, c3, c4, c5 = st.columns([2.2, 2.2, 1.6, 1.3, 1.3], vertical_alignment="bottom")
     with c1:
         preset = st.segmented_control("Display period", ["3Y", "5Y", "10Y", "All", "Custom"], default="All",
                                       key="preset", help="'All' shows January 2015 onward. Growth rates and "
@@ -112,6 +124,49 @@ with tab_overview:
                            file_name=f"romania_economic_monitor_{start:%Y%m%d}_{end:%Y%m%d}.csv",
                            mime="text/csv", icon=":material/download:", width="stretch",
                            help="All displayed series for the selected period, in tidy (long) format.")
+    with c5:
+        cooldown = data_source.cooldown_remaining(meta)
+        st.button("Refresh now", icon=":material/refresh:", width="stretch", disabled=cooldown > 0,
+                  on_click=lambda: st.session_state.update(run_refresh=True),
+                  help=(f"Available again in {cooldown} min (limits load on the official APIs)." if cooldown else
+                        "Retrieve all series from Eurostat and the ECB now. Updates this running app only; "
+                        "the GitHub repository is updated by the daily automated refresh."))
+
+    if st.session_state.pop("run_refresh", False):
+        with st.status("Retrieving official data from Eurostat and the ECB…", expanded=True) as box:
+            bar = st.progress(0.0, text="Starting…")
+
+            def _progress(i: int, n: int, entry: dict) -> None:
+                bar.progress(i / n, text=f"{i}/{n} · {entry['id']}: "
+                                         f"{'OK' if entry['status'] == 'ok' else 'FAILED (previous data kept)'}")
+            try:
+                m = data_source.manual_refresh(WORK, _progress)
+                st.session_state["refresh_result"] = {
+                    "status": m["overall_status"], "at": m["last_attempted_refresh_utc"],
+                    "failed": m.get("failed_required_series", []) + m.get("failed_optional_series", [])}
+                box.update(label=f"Refresh {m['overall_status']}",
+                           state="complete" if m["overall_status"] == "success" else "error")
+            except data_source.RefreshBusy:
+                st.session_state["refresh_result"] = {"status": "busy"}
+            except Exception as exc:  # noqa: BLE001 - report, keep previous data
+                st.session_state["refresh_result"] = {"status": "error", "error": str(exc)}
+                box.update(label="Refresh failed", state="error")
+        st.rerun()
+
+    if res := st.session_state.pop("refresh_result", None):
+        scope = ("This updated the running app only; the GitHub repository is updated by the daily automated "
+                 "refresh.")
+        if res["status"] == "success":
+            st.success(f"Refresh completed at {fmt_utc(res['at'])}: all series retrieved and validated. "
+                       + scope, icon=":material/check_circle:")
+        elif res["status"] in ("partial", "failed"):
+            st.warning(f"Refresh {res['status']} at {fmt_utc(res['at'])}. Failed: {', '.join(res['failed'])}. "
+                       "The previous validated data are kept for those series; the last successful refresh "
+                       "time was not changed. " + scope, icon=":material/warning:")
+        elif res["status"] == "busy":
+            st.info("A refresh is already running in this app instance. Try again shortly.")
+        else:
+            st.error(f"Refresh could not run ({res.get('error')}). Previous data are unchanged.")
 
     # KPI cards
     st.markdown(section("Latest readings", "Latest available observation for each indicator; "
@@ -321,6 +376,17 @@ with tab_status:
     st.caption("A refresh is successful when every required series is retrieved and validated, even if no new "
                "observations were released. 'Partial' means at least one required series failed and its "
                "last validated data are being shown.")
+    remote_note = ("checked successfully" if sync_info.get("remote_checked") else
+                   (sync_info.get("remote_error") or "remote sync disabled"))
+    st.markdown(
+        f"**Data source for this app instance:** {source_info.get('label', 'unknown')} "
+        f"(since {fmt_utc(source_info.get('since_utc'))}).  \n"
+        f"**Repository data:** `{sync_info.get('remote_url') or 'disabled'}`, {remote_note}; checked at most "
+        "every 15 minutes.  \n"
+        "**Automatic refresh:** GitHub Actions retrieves and validates all series daily at 09:00 "
+        "America/Chicago, runs the test suite and commits the data to the repository. "
+        "**Manual refresh** (Refresh now) runs the same pipeline for this running app only; it does not "
+        "write to GitHub.")
 
     srows = []
     for sid, e in meta.get("series", {}).items():

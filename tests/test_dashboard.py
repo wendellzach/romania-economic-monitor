@@ -147,8 +147,9 @@ def test_verification_evaluation_and_revision_detection():
 
 
 @pytest.mark.skipif(not HAS_DATA, reason="data not generated")
-def test_app_runs_without_exceptions():
+def test_app_runs_without_exceptions(monkeypatch):
     from streamlit.testing.v1 import AppTest
+    monkeypatch.setenv("REM_REMOTE_DATA", "0")  # no network in tests
     at = AppTest.from_file(str(DATA_DIR.parent / "app.py"), default_timeout=60).run()
     assert not at.exception
     assert len(at.tabs) == 3

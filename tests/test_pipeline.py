@@ -189,3 +189,11 @@ def test_gives_up_after_max_attempts():
     s = FakeSession([FakeResp(500)] * 3)
     with pytest.raises(FetchError, match="after 3 attempts"):
         get_with_retry("https://x", session=s, sleep=lambda _: None, max_attempts=3)
+
+
+def test_progress_callback_called_per_series(tmp_path):
+    seen = []
+    pipeline.refresh(tmp_path, series=[SPEC_A, SPEC_B], now=T0, trigger="test",
+                     fetch_fn=fetcher({"test_a": jsonstat(), "test_b": FetchError("x")}),
+                     on_progress=lambda i, n, e: seen.append((i, n, e["id"], e["status"])))
+    assert seen == [(1, 2, "test_a", "ok"), (2, 2, "test_b", "failed")]

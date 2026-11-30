@@ -32,8 +32,11 @@ def data_signature(data_dir: Path) -> str:
     return "|".join(f"{f.name}:{f.stat().st_mtime_ns}:{f.stat().st_size}" for f in files if f.exists())
 
 
-def load_bundle(data_dir: Path, verification_file: Path | None = VERIFICATION_FILE) -> Bundle:
+def load_bundle(data_dir: Path, verification_file: Path | None | str = "auto") -> Bundle:
+    """Load a data folder. ``verification_file="auto"`` reads ``<data_dir>/verification.csv``."""
     data_dir = Path(data_dir)
+    if verification_file == "auto":
+        verification_file = data_dir / VERIFICATION_FILE.name
     proc = data_dir / PROCESSED_SUBDIR
     series = {s.id: read_series_csv(proc / f"{s.id}.csv") for s in SERIES}
     tables = {t: read_table_csv(proc / f"{t}.csv") for t in DERIVED_TABLES}

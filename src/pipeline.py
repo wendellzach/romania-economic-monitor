@@ -227,15 +227,24 @@ def _write_derived(data_dir: Path, tables: dict, errors: dict) -> dict:
 
 # ---------------------------------------------------------------- orchestration
 def refresh(data_dir: Path = DATA_DIR, series: list[SeriesSpec] | None = None, now: datetime | None = None,
-            trigger: str = "local", fetch_fn: FetchFn | None = None) -> dict:
-    """Run a full refresh and write ``refresh_metadata.json``. Returns the metadata dict."""
+            trigger: str = "local", fetch_fn: FetchFn | None = None,
+            on_progress: Callable[[int, int, dict], None] | None = None) -> dict:
+    """Run a full refresh and write ``refresh_metadata.json``. Returns the metadata dict.
+
+    ``on_progress(i, n, entry)`` is called after each series (used by the dashboard's
+    Refresh Now button to display progress).
+    """
     data_dir = Path(data_dir)
     series = series if series is not None else SERIES
     now = now or datetime.now(timezone.utc)
     meta_path = data_dir / METADATA_FILENAME
     prev_meta = read_json(meta_path) or {}
 
-    entries = {spec.id: refresh_series(spec, data_dir, now, prev_meta, fetch_fn) for spec in series}
+    entries = {}
+    for i, spec in enumerate(series, 1):
+        entries[spec.id] = refresh_series(spec, data_dir, now, prev_meta, fetch_fn)
+        if on_progress:
+            on_progress(i, len(series), entries[spec.id])
     derived_meta = _write_derived(data_dir, *build_derived(data_dir, now, {s.id for s in series}))
 
     required = [e for e in entries.values() if e["required"]]

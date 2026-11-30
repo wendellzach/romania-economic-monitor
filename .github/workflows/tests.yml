@@ -1,0 +1,21 @@
+name: Tests
+
+on:
+  push:
+    paths-ignore: ["data/**"]   # data commits are already tested by the refresh workflow
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      REM_REMOTE_DATA: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
