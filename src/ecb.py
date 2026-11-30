@@ -41,7 +41,8 @@ def parse(raw: pd.DataFrame, spec: SeriesSpec) -> tuple[pd.DataFrame, dict]:
     df = pd.DataFrame({
         "period": raw["TIME_PERIOD"].astype(str),
         "value": values.astype(float),
-        "status": raw.get("OBS_STATUS", pd.Series([""] * len(raw))).astype(str),
+        # OBS_STATUS "A" = normal value; only other codes (e.g. "E" estimated, "P" provisional) are flags.
+        "status": raw.get("OBS_STATUS", pd.Series([""] * len(raw))).astype(str).replace({"A": ""}).str.lower(),
     })
     n_blank = int(df["value"].isna().sum())
     df = df[df["value"].notna()].copy()

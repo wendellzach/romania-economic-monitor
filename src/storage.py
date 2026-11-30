@@ -59,7 +59,7 @@ def read_table_csv(path: Path, date_cols: tuple[str, ...] = ("date",)) -> pd.Dat
     for c in date_cols:
         if c in df.columns:
             df[c] = pd.to_datetime(df[c], format="%Y-%m-%d")
-    for c in [c for c in df.columns if c.endswith("_status")]:
+    for c in [c for c in df.columns if c == "status" or c.endswith("_status")]:
         df[c] = df[c].fillna("").astype(str)
     return df
 
