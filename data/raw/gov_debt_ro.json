@@ -1,0 +1,341 @@
+{
+ "version": "2.0",
+ "class": "dataset",
+ "label": "Quarterly government debt",
+ "source": "ESTAT",
+ "updated": "2026-11-12T23:00:00+0100",
+ "value": {
+  "0": 36.5,
+  "1": 37.0,
+  "2": 37.6,
+  "3": 37.8,
+  "4": 38.4,
+  "5": 38.1,
+  "6": 37.7,
+  "7": 39.1,
+  "8": 37.6,
+  "9": 37.2,
+  "10": 36.4,
+  "11": 37.7,
+  "12": 37.0,
+  "13": 36.7,
+  "14": 36.3,
+  "15": 37.8,
+  "16": 37.3,
+  "17": 37.4,
+  "18": 35.8,
+  "19": 35.3,
+  "20": 34.6,
+  "21": 34.1,
+  "22": 34.0,
+  "23": 34.6,
+  "24": 33.8,
+  "25": 33.9,
+  "26": 35.2,
+  "27": 35.4,
+  "28": 37.5,
+  "29": 40.7,
+  "30": 42.9,
+  "31": 47.2,
+  "32": 47.3,
+  "33": 47.2,
+  "34": 48.4,
+  "35": 48.8,
+  "36": 48.6,
+  "37": 48.8,
+  "38": 48.8,
+  "39": 48.3,
+  "40": 50.2,
+  "41": 49.3,
+  "42": 50.0,
+  "43": 49.4,
+  "44": 52.1,
+  "45": 51.5,
+  "46": 53.2,
+  "47": 54.6,
+  "48": 55.6,
+  "49": 57.0,
+  "50": 58.4,
+  "51": 58.9,
+  "52": 59.7,
+  "53": 59.4
+ },
+ "status": {
+  "52": "p",
+  "53": "p"
+ },
+ "id": [
+  "freq",
+  "na_item",
+  "sector",
+  "unit",
+  "geo",
+  "time"
+ ],
+ "size": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  54
+ ],
+ "dimension": {
+  "freq": {
+   "label": "Time frequency",
+   "category": {
+    "index": {
+     "Q": 0
+    },
+    "label": {
+     "Q": "Quarterly"
+    }
+   }
+  },
+  "na_item": {
+   "label": "National accounts indicator (ESA 2010)",
+   "category": {
+    "index": {
+     "GD": 0
+    },
+    "label": {
+     "GD": "Government consolidated gross debt"
+    }
+   }
+  },
+  "sector": {
+   "label": "Sector",
+   "category": {
+    "index": {
+     "S13": 0
+    },
+    "label": {
+     "S13": "General government"
+    }
+   }
+  },
+  "unit": {
+   "label": "Unit of measure",
+   "category": {
+    "index": {
+     "PC_GDP": 0
+    },
+    "label": {
+     "PC_GDP": "Percentage of gross domestic product (GDP)"
+    }
+   }
+  },
+  "geo": {
+   "label": "Geopolitical entity (reporting)",
+   "category": {
+    "index": {
+     "RO": 0
+    },
+    "label": {
+     "RO": "Romania"
+    }
+   }
+  },
+  "time": {
+   "label": "Time",
+   "category": {
+    "index": {
+     "2013-Q1": 0,
+     "2013-Q2": 1,
+     "2013-Q3": 2,
+     "2013-Q4": 3,
+     "2014-Q1": 4,
+     "2014-Q2": 5,
+     "2014-Q3": 6,
+     "2014-Q4": 7,
+     "2015-Q1": 8,
+     "2015-Q2": 9,
+     "2015-Q3": 10,
+     "2015-Q4": 11,
+     "2016-Q1": 12,
+     "2016-Q2": 13,
+     "2016-Q3": 14,
+     "2016-Q4": 15,
+     "2017-Q1": 16,
+     "2017-Q2": 17,
+     "2017-Q3": 18,
+     "2017-Q4": 19,
+     "2018-Q1": 20,
+     "2018-Q2": 21,
+     "2018-Q3": 22,
+     "2018-Q4": 23,
+     "2019-Q1": 24,
+     "2019-Q2": 25,
+     "2019-Q3": 26,
+     "2019-Q4": 27,
+     "2020-Q1": 28,
+     "2020-Q2": 29,
+     "2020-Q3": 30,
+     "2020-Q4": 31,
+     "2021-Q1": 32,
+     "2021-Q2": 33,
+     "2021-Q3": 34,
+     "2021-Q4": 35,
+     "2022-Q1": 36,
+     "2022-Q2": 37,
+     "2022-Q3": 38,
+     "2022-Q4": 39,
+     "2023-Q1": 40,
+     "2023-Q2": 41,
+     "2023-Q3": 42,
+     "2023-Q4": 43,
+     "2024-Q1": 44,
+     "2024-Q2": 45,
+     "2024-Q3": 46,
+     "2024-Q4": 47,
+     "2025-Q1": 48,
+     "2025-Q2": 49,
+     "2025-Q3": 50,
+     "2025-Q4": 51,
+     "2026-Q1": 52,
+     "2026-Q2": 53
+    },
+    "label": {
+     "2013-Q1": "2013-Q1",
+     "2013-Q2": "2013-Q2",
+     "2013-Q3": "2013-Q3",
+     "2013-Q4": "2013-Q4",
+     "2014-Q1": "2014-Q1",
+     "2014-Q2": "2014-Q2",
+     "2014-Q3": "2014-Q3",
+     "2014-Q4": "2014-Q4",
+     "2015-Q1": "2015-Q1",
+     "2015-Q2": "2015-Q2",
+     "2015-Q3": "2015-Q3",
+     "2015-Q4": "2015-Q4",
+     "2016-Q1": "2016-Q1",
+     "2016-Q2": "2016-Q2",
+     "2016-Q3": "2016-Q3",
+     "2016-Q4": "2016-Q4",
+     "2017-Q1": "2017-Q1",
+     "2017-Q2": "2017-Q2",
+     "2017-Q3": "2017-Q3",
+     "2017-Q4": "2017-Q4",
+     "2018-Q1": "2018-Q1",
+     "2018-Q2": "2018-Q2",
+     "2018-Q3": "2018-Q3",
+     "2018-Q4": "2018-Q4",
+     "2019-Q1": "2019-Q1",
+     "2019-Q2": "2019-Q2",
+     "2019-Q3": "2019-Q3",
+     "2019-Q4": "2019-Q4",
+     "2020-Q1": "2020-Q1",
+     "2020-Q2": "2020-Q2",
+     "2020-Q3": "2020-Q3",
+     "2020-Q4": "2020-Q4",
+     "2021-Q1": "2021-Q1",
+     "2021-Q2": "2021-Q2",
+     "2021-Q3": "2021-Q3",
+     "2021-Q4": "2021-Q4",
+     "2022-Q1": "2022-Q1",
+     "2022-Q2": "2022-Q2",
+     "2022-Q3": "2022-Q3",
+     "2022-Q4": "2022-Q4",
+     "2023-Q1": "2023-Q1",
+     "2023-Q2": "2023-Q2",
+     "2023-Q3": "2023-Q3",
+     "2023-Q4": "2023-Q4",
+     "2024-Q1": "2024-Q1",
+     "2024-Q2": "2024-Q2",
+     "2024-Q3": "2024-Q3",
+     "2024-Q4": "2024-Q4",
+     "2025-Q1": "2025-Q1",
+     "2025-Q2": "2025-Q2",
+     "2025-Q3": "2025-Q3",
+     "2025-Q4": "2025-Q4",
+     "2026-Q1": "2026-Q1",
+     "2026-Q2": "2026-Q2"
+    }
+   }
+  }
+ },
+ "extension": {
+  "lang": "EN",
+  "id": "GOV_10Q_GGDEBT",
+  "agencyId": "ESTAT",
+  "version": "1.0",
+  "datastructure": {
+   "id": "GOV_10Q_GGDEBT",
+   "agencyId": "ESTAT",
+   "version": "72.0"
+  },
+  "annotation": [
+   {
+    "type": "CREATED",
+    "date": "2014-10-23T09:50:23+0200"
+   },
+   {
+    "type": "DISSEMINATION_DOI_XML",
+    "title": "<adms:identifier xmlns:adms=\"http://www.w3.org/ns/adms#\" xmlns:skos=\"http://www.w3.org/2004/02/skos/core.html\" xmlns:dct=\"http://purl.org/dc/terms/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><adms:Identifier rdf:about=\"https://doi.org/10.2908/GOV_10Q_GGDEBT\"><skos:notation rdf:datatype=\"http://purl.org/spar/datacite/doi\">10.2908/GOV_10Q_GGDEBT</skos:notation><dct:creator rdf:resource=\"http://publications.europa.eu/resource/authority/corporate-body/ESTAT\"/><dct:issued rdf:datatype=\"http://www.w3.org/2001/XMLSchema#date\">2023-01-19</dct:issued></adms:Identifier></adms:identifier>"
+   },
+   {
+    "type": "DISSEMINATION_OBJECT_TYPE",
+    "title": "DATASET"
+   },
+   {
+    "type": "DISSEMINATION_TIMESTAMP_DATA",
+    "date": "2026-11-12T23:00:00+0100"
+   },
+   {
+    "type": "DISSEMINATION_TIMESTAMP_GLOBAL",
+    "date": "2026-11-12T23:00:00+0100"
+   },
+   {
+    "type": "DISSEMINATION_TIMESTAMP_PLANNED",
+    "date": "2026-11-12T23:00:00+0100"
+   },
+   {
+    "type": "ESMS_HTML",
+    "title": "Explanatory texts (metadata)",
+    "href": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10q_ggdebt_esms.htm"
+   },
+   {
+    "type": "ESMS_SDMX",
+    "title": "Explanatory texts (metadata)",
+    "href": "https://ec.europa.eu/eurostat/api/dissemination/files?file=metadata/gov_10q_ggdebt_esms.sdmx.zip"
+   },
+   {
+    "type": "OBS_COUNT",
+    "title": "610308"
+   },
+   {
+    "type": "OBS_PERIOD_OVERALL_LATEST",
+    "title": "2026-Q2"
+   },
+   {
+    "type": "OBS_PERIOD_OVERALL_OLDEST",
+    "title": "1994-Q1"
+   },
+   {
+    "type": "SOURCE_INSTITUTIONS",
+    "text": "Eurostat"
+   },
+   {
+    "type": "UPDATE_DATA",
+    "date": "2026-11-12T23:00:00+0100"
+   },
+   {
+    "type": "UPDATE_STRUCTURE",
+    "date": "2026-10-21T11:00:00+0200"
+   }
+  ],
+  "status": {
+   "label": {
+    "p": "provisional"
+   }
+  },
+  "positions-with-no-data": {
+   "freq": [],
+   "na_item": [],
+   "sector": [],
+   "unit": [],
+   "geo": [],
+   "time": []
+  }
+ }
+}

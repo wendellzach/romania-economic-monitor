@@ -1,0 +1,358 @@
+{
+ "version": "2.0",
+ "class": "dataset",
+ "label": "Gross domestic product (GDP) and main components (output, expenditure and income) - quarterly data",
+ "source": "ESTAT",
+ "updated": "2026-11-30T11:00:00+0100",
+ "value": {
+  "0": -3.1,
+  "1": -1.5,
+  "2": 2.0,
+  "3": 4.0,
+  "4": 5.0,
+  "5": 3.5,
+  "6": 4.5,
+  "7": 3.5,
+  "8": 3.6,
+  "9": 4.5,
+  "10": 2.4,
+  "11": 2.1,
+  "12": 3.5,
+  "13": 2.2,
+  "14": 2.7,
+  "15": 3.1,
+  "16": 5.3,
+  "17": 8.4,
+  "18": 9.8,
+  "19": 9.3,
+  "20": 5.6,
+  "21": 4.6,
+  "22": 5.8,
+  "23": 5.2,
+  "24": 4.7,
+  "25": 5.1,
+  "26": 2.6,
+  "27": 5.3,
+  "28": 2.1,
+  "29": -8.5,
+  "30": -4.9,
+  "31": -2.4,
+  "32": 2.1,
+  "33": 12.2,
+  "34": 7.9,
+  "35": 2.1,
+  "36": 5.0,
+  "37": 3.8,
+  "38": 4.3,
+  "39": 6.6,
+  "40": 1.8,
+  "41": 2.9,
+  "42": 2.7,
+  "43": 2.6,
+  "44": 2.1,
+  "45": 1.0,
+  "46": 0.6,
+  "47": 0.8,
+  "48": 1.0,
+  "49": 1.7,
+  "50": 1.5,
+  "51": -1.1,
+  "52": -1.4,
+  "53": -1.9,
+  "54": 0.3
+ },
+ "status": {
+  "48": "p",
+  "49": "p",
+  "50": "p",
+  "51": "p",
+  "52": "p",
+  "53": "p",
+  "54": "p"
+ },
+ "id": [
+  "freq",
+  "unit",
+  "s_adj",
+  "na_item",
+  "geo",
+  "time"
+ ],
+ "size": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  55
+ ],
+ "dimension": {
+  "freq": {
+   "label": "Time frequency",
+   "category": {
+    "index": {
+     "Q": 0
+    },
+    "label": {
+     "Q": "Quarterly"
+    }
+   }
+  },
+  "unit": {
+   "label": "Unit of measure",
+   "category": {
+    "index": {
+     "CLV_PCH_SM": 0
+    },
+    "label": {
+     "CLV_PCH_SM": "Chain linked volumes, percentage change compared to same period in previous year"
+    }
+   }
+  },
+  "s_adj": {
+   "label": "Seasonal adjustment",
+   "category": {
+    "index": {
+     "SCA": 0
+    },
+    "label": {
+     "SCA": "Seasonally and calendar adjusted data"
+    }
+   }
+  },
+  "na_item": {
+   "label": "National accounts indicator (ESA 2010)",
+   "category": {
+    "index": {
+     "B1GQ": 0
+    },
+    "label": {
+     "B1GQ": "Gross domestic product at market prices"
+    }
+   }
+  },
+  "geo": {
+   "label": "Geopolitical entity (reporting)",
+   "category": {
+    "index": {
+     "RO": 0
+    },
+    "label": {
+     "RO": "Romania"
+    }
+   }
+  },
+  "time": {
+   "label": "Time",
+   "category": {
+    "index": {
+     "2013-Q1": 0,
+     "2013-Q2": 1,
+     "2013-Q3": 2,
+     "2013-Q4": 3,
+     "2014-Q1": 4,
+     "2014-Q2": 5,
+     "2014-Q3": 6,
+     "2014-Q4": 7,
+     "2015-Q1": 8,
+     "2015-Q2": 9,
+     "2015-Q3": 10,
+     "2015-Q4": 11,
+     "2016-Q1": 12,
+     "2016-Q2": 13,
+     "2016-Q3": 14,
+     "2016-Q4": 15,
+     "2017-Q1": 16,
+     "2017-Q2": 17,
+     "2017-Q3": 18,
+     "2017-Q4": 19,
+     "2018-Q1": 20,
+     "2018-Q2": 21,
+     "2018-Q3": 22,
+     "2018-Q4": 23,
+     "2019-Q1": 24,
+     "2019-Q2": 25,
+     "2019-Q3": 26,
+     "2019-Q4": 27,
+     "2020-Q1": 28,
+     "2020-Q2": 29,
+     "2020-Q3": 30,
+     "2020-Q4": 31,
+     "2021-Q1": 32,
+     "2021-Q2": 33,
+     "2021-Q3": 34,
+     "2021-Q4": 35,
+     "2022-Q1": 36,
+     "2022-Q2": 37,
+     "2022-Q3": 38,
+     "2022-Q4": 39,
+     "2023-Q1": 40,
+     "2023-Q2": 41,
+     "2023-Q3": 42,
+     "2023-Q4": 43,
+     "2024-Q1": 44,
+     "2024-Q2": 45,
+     "2024-Q3": 46,
+     "2024-Q4": 47,
+     "2025-Q1": 48,
+     "2025-Q2": 49,
+     "2025-Q3": 50,
+     "2025-Q4": 51,
+     "2026-Q1": 52,
+     "2026-Q2": 53,
+     "2026-Q3": 54
+    },
+    "label": {
+     "2013-Q1": "2013-Q1",
+     "2013-Q2": "2013-Q2",
+     "2013-Q3": "2013-Q3",
+     "2013-Q4": "2013-Q4",
+     "2014-Q1": "2014-Q1",
+     "2014-Q2": "2014-Q2",
+     "2014-Q3": "2014-Q3",
+     "2014-Q4": "2014-Q4",
+     "2015-Q1": "2015-Q1",
+     "2015-Q2": "2015-Q2",
+     "2015-Q3": "2015-Q3",
+     "2015-Q4": "2015-Q4",
+     "2016-Q1": "2016-Q1",
+     "2016-Q2": "2016-Q2",
+     "2016-Q3": "2016-Q3",
+     "2016-Q4": "2016-Q4",
+     "2017-Q1": "2017-Q1",
+     "2017-Q2": "2017-Q2",
+     "2017-Q3": "2017-Q3",
+     "2017-Q4": "2017-Q4",
+     "2018-Q1": "2018-Q1",
+     "2018-Q2": "2018-Q2",
+     "2018-Q3": "2018-Q3",
+     "2018-Q4": "2018-Q4",
+     "2019-Q1": "2019-Q1",
+     "2019-Q2": "2019-Q2",
+     "2019-Q3": "2019-Q3",
+     "2019-Q4": "2019-Q4",
+     "2020-Q1": "2020-Q1",
+     "2020-Q2": "2020-Q2",
+     "2020-Q3": "2020-Q3",
+     "2020-Q4": "2020-Q4",
+     "2021-Q1": "2021-Q1",
+     "2021-Q2": "2021-Q2",
+     "2021-Q3": "2021-Q3",
+     "2021-Q4": "2021-Q4",
+     "2022-Q1": "2022-Q1",
+     "2022-Q2": "2022-Q2",
+     "2022-Q3": "2022-Q3",
+     "2022-Q4": "2022-Q4",
+     "2023-Q1": "2023-Q1",
+     "2023-Q2": "2023-Q2",
+     "2023-Q3": "2023-Q3",
+     "2023-Q4": "2023-Q4",
+     "2024-Q1": "2024-Q1",
+     "2024-Q2": "2024-Q2",
+     "2024-Q3": "2024-Q3",
+     "2024-Q4": "2024-Q4",
+     "2025-Q1": "2025-Q1",
+     "2025-Q2": "2025-Q2",
+     "2025-Q3": "2025-Q3",
+     "2025-Q4": "2025-Q4",
+     "2026-Q1": "2026-Q1",
+     "2026-Q2": "2026-Q2",
+     "2026-Q3": "2026-Q3"
+    }
+   }
+  }
+ },
+ "extension": {
+  "lang": "EN",
+  "id": "NAMQ_10_GDP",
+  "agencyId": "ESTAT",
+  "version": "1.0",
+  "datastructure": {
+   "id": "NAMQ_10_GDP",
+   "agencyId": "ESTAT",
+   "version": "172.0"
+  },
+  "annotation": [
+   {
+    "type": "CREATED",
+    "date": "2014-09-04T14:58:29+0200"
+   },
+   {
+    "type": "DISSEMINATION_DOI_XML",
+    "title": "<adms:identifier xmlns:adms=\"http://www.w3.org/ns/adms#\" xmlns:skos=\"http://www.w3.org/2004/02/skos/core.html\" xmlns:dct=\"http://purl.org/dc/terms/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><adms:Identifier rdf:about=\"https://doi.org/10.2908/NAMQ_10_GDP\"><skos:notation rdf:datatype=\"http://purl.org/spar/datacite/doi\">10.2908/NAMQ_10_GDP</skos:notation><dct:creator rdf:resource=\"http://publications.europa.eu/resource/authority/corporate-body/ESTAT\"/><dct:issued rdf:datatype=\"http://www.w3.org/2001/XMLSchema#date\">2023-01-23</dct:issued></adms:Identifier></adms:identifier>"
+   },
+   {
+    "type": "DISSEMINATION_OBJECT_TYPE",
+    "title": "DATASET"
+   },
+   {
+    "type": "DISSEMINATION_TIMESTAMP_DATA",
+    "date": "2026-11-30T11:00:00+0100"
+   },
+   {
+    "type": "DISSEMINATION_TIMESTAMP_GLOBAL",
+    "date": "2026-11-30T11:00:00+0100"
+   },
+   {
+    "type": "DISSEMINATION_TIMESTAMP_PLANNED",
+    "date": "2026-11-30T11:00:00+0100"
+   },
+   {
+    "type": "ESMS_HTML",
+    "title": "Explanatory texts (metadata)",
+    "href": "https://ec.europa.eu/eurostat/cache/metadata/en/namq_10_gdp_esms.htm"
+   },
+   {
+    "type": "ESMS_SDMX",
+    "title": "Explanatory texts (metadata)",
+    "href": "https://ec.europa.eu/eurostat/api/dissemination/files?file=metadata/namq_10_gdp_esms.sdmx.zip"
+   },
+   {
+    "type": "FOOTNOTE",
+    "title": "Footnote (metadata)",
+    "href": "https://ec.europa.eu/eurostat/cache/metadata/Annexes/namq_10_gdp_esms_an_namq_10_gdp.xlsx"
+   },
+   {
+    "type": "OBS_COUNT",
+    "title": "8417851"
+   },
+   {
+    "type": "OBS_PERIOD_OVERALL_LATEST",
+    "title": "2026-Q3"
+   },
+   {
+    "type": "OBS_PERIOD_OVERALL_OLDEST",
+    "title": "1978-Q1"
+   },
+   {
+    "type": "SOURCE_INSTITUTIONS",
+    "text": "Eurostat"
+   },
+   {
+    "type": "UPDATE_DATA",
+    "date": "2026-11-30T11:00:00+0100"
+   },
+   {
+    "type": "UPDATE_FOOTNOTES",
+    "date": "2026-11-16T12:30:44Z"
+   },
+   {
+    "type": "UPDATE_STRUCTURE",
+    "date": "2026-10-29T23:00:00+0100"
+   }
+  ],
+  "status": {
+   "label": {
+    "p": "provisional"
+   }
+  },
+  "positions-with-no-data": {
+   "freq": [],
+   "unit": [],
+   "s_adj": [],
+   "na_item": [],
+   "geo": [],
+   "time": []
+  }
+ }
+}

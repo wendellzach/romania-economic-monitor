@@ -1,0 +1,118 @@
+name: Refresh data
+
+# Daily at 09:00 America/Chicago. GitHub cron runs in UTC, and Chicago is UTC-5 (CDT) in summer
+# and UTC-6 (CST) in winter, so both candidate times are scheduled and the "gate" step lets only
+# the one matching the current Chicago offset proceed. Both are after the ECB's ~14:15 CET fixing.
+on:
+  schedule:
+    - cron: "0 14 * * *"   # 09:00 CDT (daylight time)
+    - cron: "0 15 * * *"   # 09:00 CST (standard time)
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit refreshed data files
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false   # never run two refreshes at once; queue instead
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Gate scheduled runs to 09:00 America/Chicago
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+        run: |
+          if [ "$EVENT" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          offset=$(TZ=America/Chicago date +%z)            # -0500 (CDT) or -0600 (CST)
+          if [ "$offset" = "-0500" ]; then want="0 14 * * *"; else want="0 15 * * *"; fi
+          if [ "$CRON" = "$want" ]; then run=true; else run=false; fi
+          echo "Chicago offset $offset; triggered by '$CRON'; 09:00 schedule is '$want' -> run=$run"
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        if: steps.gate.outputs.run == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Retrieve, validate and transform official data
+        id: refresh
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          set +e
+          python scripts/refresh_data.py --trigger github-actions 2>&1 | tee refresh.log
+          code=${PIPESTATUS[0]}
+          echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+          status=$(python -c "import json; print(json.load(open('data/refresh_metadata.json'))['overall_status'])")
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+          if [ "$status" != "success" ]; then
+            echo "::warning title=Refresh $status::Some series failed; last-known-good data were kept. See the job summary."
+          fi
+          exit 0
+
+      - name: Run automated tests on the refreshed data
+        if: steps.gate.outputs.run == 'true'
+        env:
+          REM_REMOTE_DATA: "0"
+        run: python -m pytest -q
+
+      - name: Job summary
+        if: always() && steps.gate.outputs.run == 'true'
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          m = json.load(open("data/refresh_metadata.json"))
+          print(f"## Data refresh: {m['overall_status'].upper()}\n")
+          print(f"- Attempted: {m['last_attempted_refresh_utc']} (UTC)")
+          print(f"- Last fully successful: {m['last_successful_refresh_utc']} (UTC)\n")
+          print("| Series | Status | Data | Latest obs. | Obs. | New | Revised | Errors |")
+          print("|---|---|---|---|---|---|---|---|")
+          for sid, e in m["series"].items():
+              err = "; ".join(e.get("errors", []))[:150].replace("|", "/")
+              print(f"| {sid} | {e['status']} | {e.get('data_source')} | {e.get('latest_obs')} | {e.get('n_obs')} "
+                    f"| {e.get('n_new_periods', 0)} | {e.get('n_revised_periods', 0)} | {err} |")
+          PY
+
+      - name: Commit and push refreshed data
+        if: steps.gate.outputs.run == 'true'
+        env:
+          STATUS: ${{ steps.refresh.outputs.status }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "No data changes to commit."; exit 0; fi
+          git commit -m "Data refresh $(date -u +%Y-%m-%dT%H:%MZ): ${STATUS}"
+          for attempt in 1 2 3 4; do
+            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            echo "Push failed (attempt $attempt); rebasing on the latest ${GITHUB_REF_NAME}"
+            sleep $((2 ** attempt))
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
+          done
+          echo "::error::Could not push refreshed data"; exit 1
+
+      - name: Upload refresh log
+        if: always() && steps.gate.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: refresh-log-${{ github.run_id }}
+          path: refresh.log
+          retention-days: 30
+
+      - name: Fail if every required series failed
+        if: steps.gate.outputs.run == 'true' && steps.refresh.outputs.exit_code != '0'
+        run: |
+          echo "::error::All required series failed to refresh; previous data were kept."
+          exit 1

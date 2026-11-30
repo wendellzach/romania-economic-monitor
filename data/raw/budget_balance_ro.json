@@ -1,0 +1,209 @@
+{
+ "version": "2.0",
+ "class": "dataset",
+ "label": "Government deficit/surplus, debt and associated data",
+ "source": "ESTAT",
+ "updated": "2026-10-21T11:00:00+0200",
+ "value": {
+  "0": -2.3,
+  "1": -1.2,
+  "2": -0.5,
+  "3": -2.5,
+  "4": -2.5,
+  "5": -2.8,
+  "6": -4.4,
+  "7": -9.3,
+  "8": -7.2,
+  "9": -6.5,
+  "10": -6.6,
+  "11": -9.2,
+  "12": -7.8
+ },
+ "id": [
+  "freq",
+  "unit",
+  "sector",
+  "na_item",
+  "geo",
+  "time"
+ ],
+ "size": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  13
+ ],
+ "dimension": {
+  "freq": {
+   "label": "Time frequency",
+   "category": {
+    "index": {
+     "A": 0
+    },
+    "label": {
+     "A": "Annual"
+    }
+   }
+  },
+  "unit": {
+   "label": "Unit of measure",
+   "category": {
+    "index": {
+     "PC_GDP": 0
+    },
+    "label": {
+     "PC_GDP": "Percentage of gross domestic product (GDP)"
+    }
+   }
+  },
+  "sector": {
+   "label": "Sector",
+   "category": {
+    "index": {
+     "S13": 0
+    },
+    "label": {
+     "S13": "General government"
+    }
+   }
+  },
+  "na_item": {
+   "label": "National accounts indicator (ESA 2010)",
+   "category": {
+    "index": {
+     "B9": 0
+    },
+    "label": {
+     "B9": "Net lending (+)/net borrowing (-)"
+    }
+   }
+  },
+  "geo": {
+   "label": "Geopolitical entity (reporting)",
+   "category": {
+    "index": {
+     "RO": 0
+    },
+    "label": {
+     "RO": "Romania"
+    }
+   }
+  },
+  "time": {
+   "label": "Time",
+   "category": {
+    "index": {
+     "2013": 0,
+     "2014": 1,
+     "2015": 2,
+     "2016": 3,
+     "2017": 4,
+     "2018": 5,
+     "2019": 6,
+     "2020": 7,
+     "2021": 8,
+     "2022": 9,
+     "2023": 10,
+     "2024": 11,
+     "2025": 12
+    },
+    "label": {
+     "2013": "2013",
+     "2014": "2014",
+     "2015": "2015",
+     "2016": "2016",
+     "2017": "2017",
+     "2018": "2018",
+     "2019": "2019",
+     "2020": "2020",
+     "2021": "2021",
+     "2022": "2022",
+     "2023": "2023",
+     "2024": "2024",
+     "2025": "2025"
+    }
+   }
+  }
+ },
+ "extension": {
+  "lang": "EN",
+  "id": "GOV_10DD_EDPT1",
+  "agencyId": "ESTAT",
+  "version": "1.0",
+  "datastructure": {
+   "id": "GOV_10DD_EDPT1",
+   "agencyId": "ESTAT",
+   "version": "55.0"
+  },
+  "annotation": [
+   {
+    "type": "CREATED",
+    "date": "2014-10-21T09:46:28+0200"
+   },
+   {
+    "type": "DISSEMINATION_DOI_XML",
+    "title": "<adms:identifier xmlns:adms=\"http://www.w3.org/ns/adms#\" xmlns:skos=\"http://www.w3.org/2004/02/skos/core.html\" xmlns:dct=\"http://purl.org/dc/terms/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><adms:Identifier rdf:about=\"https://doi.org/10.2908/GOV_10DD_EDPT1\"><skos:notation rdf:datatype=\"http://purl.org/spar/datacite/doi\">10.2908/GOV_10DD_EDPT1</skos:notation><dct:creator rdf:resource=\"http://publications.europa.eu/resource/authority/corporate-body/ESTAT\"/><dct:issued rdf:datatype=\"http://www.w3.org/2001/XMLSchema#date\">2023-01-19</dct:issued></adms:Identifier></adms:identifier>"
+   },
+   {
+    "type": "DISSEMINATION_OBJECT_TYPE",
+    "title": "DATASET"
+   },
+   {
+    "type": "DISSEMINATION_TIMESTAMP_DATA",
+    "date": "2026-10-21T11:00:00+0200"
+   },
+   {
+    "type": "DISSEMINATION_TIMESTAMP_GLOBAL",
+    "date": "2026-10-21T11:00:00+0200"
+   },
+   {
+    "type": "DISSEMINATION_TIMESTAMP_PLANNED",
+    "date": "2026-10-21T11:00:00+0200"
+   },
+   {
+    "type": "ESMS_HTML",
+    "title": "Explanatory texts (metadata)",
+    "href": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10dd_esms.htm"
+   },
+   {
+    "type": "ESMS_SDMX",
+    "title": "Explanatory texts (metadata)",
+    "href": "https://ec.europa.eu/eurostat/api/dissemination/files?file=metadata/gov_10dd_esms.sdmx.zip"
+   },
+   {
+    "type": "OBS_COUNT",
+    "title": "56909"
+   },
+   {
+    "type": "OBS_PERIOD_OVERALL_LATEST",
+    "title": "2025"
+   },
+   {
+    "type": "OBS_PERIOD_OVERALL_OLDEST",
+    "title": "1995"
+   },
+   {
+    "type": "SOURCE_INSTITUTIONS",
+    "text": "Eurostat"
+   },
+   {
+    "type": "UPDATE_DATA",
+    "date": "2026-10-21T11:00:00+0200"
+   },
+   {
+    "type": "UPDATE_STRUCTURE",
+    "date": "2026-04-22T11:00:00+0200"
+   }
+  ],
+  "positions-with-no-data": {
+   "freq": [],
+   "unit": [],
+   "sector": [],
+   "na_item": [],
+   "geo": [],
+   "time": []
+  }
+ }
+}
