@@ -1,12 +1,14 @@
 {
-  "validated_at_utc": "2026-11-30T17:43:37+00:00",
+  "validated_at_utc": "2026-11-30T17:50:56Z",
   "results": [
     {
       "id": "gdp_real_yoy_ro",
-      "source": "Eurostat",
+      "source": "eurostat",
       "dataset": "namq_10_gdp",
+      "role": "core",
+      "required": true,
       "ok": true,
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=RO&na_item=B1GQ&unit=CLV_PCH_SM&s_adj=SCA&sinceTimePeriod=2014-Q1",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=RO&na_item=B1GQ&unit=CLV_PCH_SM&s_adj=SCA&sinceTimePeriod=2013-Q1",
       "labels": {
         "freq": "Quarterly",
         "unit": "Chain linked volumes, percentage change compared to same period in previous year",
@@ -14,75 +16,51 @@
         "na_item": "Gross domestic product at market prices",
         "geo": "Romania"
       },
-      "n_obs": 51,
-      "first_obs": "2014-Q1",
+      "n_obs": 55,
+      "first_obs": "2013-Q1",
       "latest_obs": "2026-Q3",
       "latest_value": 0.3,
       "status_flags": {
+        "": 48,
         "p": 7
       },
-      "flagged_periods_recent": {
-        "2025-Q2": "p",
-        "2025-Q3": "p",
-        "2025-Q4": "p",
-        "2026-Q1": "p",
-        "2026-Q2": "p",
-        "2026-Q3": "p"
-      },
-      "trailing_empty_periods": [],
-      "dataset_updated": "2026-11-30T11:00:00+0100",
-      "errors": []
+      "source_last_updated": "2026-11-30T11:00:00+0100",
+      "errors": [],
+      "warnings": []
     },
     {
       "id": "hicp_yoy_ro",
-      "source": "Eurostat",
+      "source": "eurostat",
       "dataset": "prc_hicp_minr",
+      "role": "core",
+      "required": true,
       "ok": true,
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=RO&coicop18=TOTAL&unit=RCH_A&sinceTimePeriod=2014-01",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=RO&coicop18=TOTAL&unit=RCH_A&sinceTimePeriod=2013-01",
       "labels": {
         "freq": "Monthly",
         "unit": "Annual rate of change",
         "coicop18": "Total",
         "geo": "Romania"
       },
-      "n_obs": 154,
-      "first_obs": "2014-01",
+      "n_obs": 166,
+      "first_obs": "2013-01",
       "latest_obs": "2026-10",
       "latest_value": 7.0,
-      "status_flags": {},
-      "flagged_periods_recent": {},
-      "trailing_empty_periods": [],
-      "dataset_updated": "2026-11-18T11:00:00+0100",
-      "errors": []
-    },
-    {
-      "id": "hicp_yoy_ro_archived",
-      "source": "Eurostat",
-      "dataset": "prc_hicp_manr",
-      "ok": true,
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_manr?geo=RO&coicop=CP00&unit=RCH_A&sinceTimePeriod=2014-01",
-      "labels": {
-        "freq": "Monthly",
-        "unit": "Annual rate of change",
-        "coicop": "All-items HICP",
-        "geo": "Romania"
+      "status_flags": {
+        "": 166
       },
-      "n_obs": 144,
-      "first_obs": "2014-01",
-      "latest_obs": "2025-12",
-      "latest_value": 8.6,
-      "status_flags": {},
-      "flagged_periods_recent": {},
-      "trailing_empty_periods": [],
-      "dataset_updated": "2026-02-06T23:00:00+0100",
-      "errors": []
+      "source_last_updated": "2026-11-18T11:00:00+0100",
+      "errors": [],
+      "warnings": []
     },
     {
       "id": "unemployment_ro",
-      "source": "Eurostat",
+      "source": "eurostat",
       "dataset": "une_rt_m",
+      "role": "core",
+      "required": true,
       "ok": true,
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=RO&s_adj=SA&age=TOTAL&sex=T&unit=PC_ACT&sinceTimePeriod=2014-01",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=RO&s_adj=SA&age=TOTAL&sex=T&unit=PC_ACT&sinceTimePeriod=2013-01",
       "labels": {
         "freq": "Monthly",
         "s_adj": "Seasonally adjusted data, not calendar adjusted data",
@@ -91,24 +69,27 @@
         "sex": "Total",
         "geo": "Romania"
       },
-      "n_obs": 153,
-      "first_obs": "2014-01",
+      "n_obs": 165,
+      "first_obs": "2013-01",
       "latest_obs": "2026-09",
       "latest_value": 6.3,
-      "status_flags": {},
-      "flagged_periods_recent": {},
-      "trailing_empty_periods": [
-        "2026-10"
-      ],
-      "dataset_updated": "2026-11-24T11:00:00+0100",
-      "errors": []
+      "status_flags": {
+        "": 165
+      },
+      "source_last_updated": "2026-11-24T11:00:00+0100",
+      "errors": [],
+      "warnings": [
+        "periods on source time axis not yet released: ['2026-10']"
+      ]
     },
     {
       "id": "industrial_production_ro",
-      "source": "Eurostat",
+      "source": "eurostat",
       "dataset": "sts_inpr_m",
+      "role": "core",
+      "required": true,
       "ok": true,
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?geo=RO&indic_bt=PRD&nace_r2=B-D&s_adj=SCA&unit=I21&sinceTimePeriod=2014-01",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?geo=RO&indic_bt=PRD&nace_r2=B-D&s_adj=SCA&unit=I21&sinceTimePeriod=2013-01",
       "labels": {
         "freq": "Monthly",
         "indic_bt": "Production (volume)",
@@ -117,28 +98,26 @@
         "unit": "Index, 2021=100",
         "geo": "Romania"
       },
-      "n_obs": 153,
-      "first_obs": "2014-01",
+      "n_obs": 165,
+      "first_obs": "2013-01",
       "latest_obs": "2026-09",
       "latest_value": 90.7,
       "status_flags": {
+        "": 162,
         "p": 3
       },
-      "flagged_periods_recent": {
-        "2024-12": "p",
-        "2025-12": "p",
-        "2026-09": "p"
-      },
-      "trailing_empty_periods": [],
-      "dataset_updated": "2026-11-19T11:00:00+0100",
-      "errors": []
+      "source_last_updated": "2026-11-19T11:00:00+0100",
+      "errors": [],
+      "warnings": []
     },
     {
       "id": "budget_balance_ro",
-      "source": "Eurostat",
+      "source": "eurostat",
       "dataset": "gov_10dd_edpt1",
+      "role": "core",
+      "required": true,
       "ok": true,
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=RO&na_item=B9&sector=S13&unit=PC_GDP",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=RO&na_item=B9&sector=S13&unit=PC_GDP&sinceTimePeriod=2013",
       "labels": {
         "freq": "Annual",
         "unit": "Percentage of gross domestic product (GDP)",
@@ -146,22 +125,25 @@
         "na_item": "Net lending (+)/net borrowing (-)",
         "geo": "Romania"
       },
-      "n_obs": 31,
-      "first_obs": "1995",
+      "n_obs": 13,
+      "first_obs": "2013",
       "latest_obs": "2025",
       "latest_value": -7.8,
-      "status_flags": {},
-      "flagged_periods_recent": {},
-      "trailing_empty_periods": [],
-      "dataset_updated": "2026-10-21T11:00:00+0200",
-      "errors": []
+      "status_flags": {
+        "": 13
+      },
+      "source_last_updated": "2026-10-21T11:00:00+0200",
+      "errors": [],
+      "warnings": []
     },
     {
       "id": "gov_debt_ro",
-      "source": "Eurostat",
+      "source": "eurostat",
       "dataset": "gov_10q_ggdebt",
+      "role": "core",
+      "required": true,
       "ok": true,
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggdebt?geo=RO&na_item=GD&sector=S13&unit=PC_GDP",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggdebt?geo=RO&na_item=GD&sector=S13&unit=PC_GDP&sinceTimePeriod=2013-Q1",
       "labels": {
         "freq": "Quarterly",
         "na_item": "Government consolidated gross debt",
@@ -169,27 +151,74 @@
         "unit": "Percentage of gross domestic product (GDP)",
         "geo": "Romania"
       },
-      "n_obs": 106,
-      "first_obs": "2000-Q1",
+      "n_obs": 54,
+      "first_obs": "2013-Q1",
       "latest_obs": "2026-Q2",
       "latest_value": 59.4,
       "status_flags": {
+        "": 52,
         "p": 2
       },
-      "flagged_periods_recent": {
-        "2026-Q1": "p",
-        "2026-Q2": "p"
+      "source_last_updated": "2026-11-12T23:00:00+0100",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "ecb_ron_per_eur",
+      "source": "ecb",
+      "dataset": "EXR/D.RON.EUR.SP00.A",
+      "role": "core",
+      "required": true,
+      "ok": true,
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.RON.EUR.SP00.A?startPeriod=2013-01-01&format=csvdata",
+      "labels": {
+        "title": "Romanian leu/Euro ECB reference exchange rate",
+        "unit": "RON",
+        "decimals": "4"
       },
-      "trailing_empty_periods": [],
-      "dataset_updated": "2026-11-12T23:00:00+0100",
-      "errors": []
+      "n_obs": 3560,
+      "first_obs": "2013-01-02",
+      "latest_obs": "2026-11-30",
+      "latest_value": 5.3445,
+      "status_flags": {
+        "A": 3560
+      },
+      "source_last_updated": null,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "ecb_usd_per_eur",
+      "source": "ecb",
+      "dataset": "EXR/D.USD.EUR.SP00.A",
+      "role": "core",
+      "required": true,
+      "ok": true,
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2013-01-01&format=csvdata",
+      "labels": {
+        "title": "US dollar/Euro ECB reference exchange rate",
+        "unit": "USD",
+        "decimals": "4"
+      },
+      "n_obs": 3560,
+      "first_obs": "2013-01-02",
+      "latest_obs": "2026-11-30",
+      "latest_value": 1.0894,
+      "status_flags": {
+        "A": 3560
+      },
+      "source_last_updated": null,
+      "errors": [],
+      "warnings": []
     },
     {
       "id": "exports_ro",
-      "source": "Eurostat",
+      "source": "eurostat",
       "dataset": "ext_st_27_2020msbec",
+      "role": "core",
+      "required": true,
       "ok": true,
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ext_st_27_2020msbec?geo=RO&stk_flow=EXP&indic_et=TRD_VAL&partner=WORLD&bclas_bec=TOTAL&sinceTimePeriod=2014-01",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ext_st_27_2020msbec?geo=RO&stk_flow=EXP&indic_et=TRD_VAL&partner=WORLD&bclas_bec=TOTAL&sinceTimePeriod=2013-01",
       "labels": {
         "freq": "Monthly",
         "stk_flow": "Exports",
@@ -198,22 +227,25 @@
         "bclas_bec": "Total",
         "geo": "Romania"
       },
-      "n_obs": 153,
-      "first_obs": "2014-01",
+      "n_obs": 165,
+      "first_obs": "2013-01",
       "latest_obs": "2026-09",
       "latest_value": 9453.0,
-      "status_flags": {},
-      "flagged_periods_recent": {},
-      "trailing_empty_periods": [],
-      "dataset_updated": "2026-11-13T11:00:00+0100",
-      "errors": []
+      "status_flags": {
+        "": 165
+      },
+      "source_last_updated": "2026-11-13T11:00:00+0100",
+      "errors": [],
+      "warnings": []
     },
     {
       "id": "imports_ro",
-      "source": "Eurostat",
+      "source": "eurostat",
       "dataset": "ext_st_27_2020msbec",
+      "role": "core",
+      "required": true,
       "ok": true,
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ext_st_27_2020msbec?geo=RO&stk_flow=IMP&indic_et=TRD_VAL&partner=WORLD&bclas_bec=TOTAL&sinceTimePeriod=2014-01",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ext_st_27_2020msbec?geo=RO&stk_flow=IMP&indic_et=TRD_VAL&partner=WORLD&bclas_bec=TOTAL&sinceTimePeriod=2013-01",
       "labels": {
         "freq": "Monthly",
         "stk_flow": "Imports",
@@ -222,22 +254,25 @@
         "bclas_bec": "Total",
         "geo": "Romania"
       },
-      "n_obs": 153,
-      "first_obs": "2014-01",
+      "n_obs": 165,
+      "first_obs": "2013-01",
       "latest_obs": "2026-09",
       "latest_value": 12527.4,
-      "status_flags": {},
-      "flagged_periods_recent": {},
-      "trailing_empty_periods": [],
-      "dataset_updated": "2026-11-13T11:00:00+0100",
-      "errors": []
+      "status_flags": {
+        "": 165
+      },
+      "source_last_updated": "2026-11-13T11:00:00+0100",
+      "errors": [],
+      "warnings": []
     },
     {
       "id": "gdp_real_yoy_eu27",
-      "source": "Eurostat",
+      "source": "eurostat",
       "dataset": "namq_10_gdp",
+      "role": "comparison",
+      "required": false,
       "ok": true,
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=EU27_2020&na_item=B1GQ&unit=CLV_PCH_SM&s_adj=SCA&sinceTimePeriod=2014-Q1",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=EU27_2020&na_item=B1GQ&unit=CLV_PCH_SM&s_adj=SCA&sinceTimePeriod=2013-Q1",
       "labels": {
         "freq": "Quarterly",
         "unit": "Chain linked volumes, percentage change compared to same period in previous year",
@@ -245,44 +280,50 @@
         "na_item": "Gross domestic product at market prices",
         "geo": "European Union - 27 countries (from 2020)"
       },
-      "n_obs": 51,
-      "first_obs": "2014-Q1",
+      "n_obs": 55,
+      "first_obs": "2013-Q1",
       "latest_obs": "2026-Q3",
       "latest_value": 1.5,
-      "status_flags": {},
-      "flagged_periods_recent": {},
-      "trailing_empty_periods": [],
-      "dataset_updated": "2026-11-30T11:00:00+0100",
-      "errors": []
+      "status_flags": {
+        "": 55
+      },
+      "source_last_updated": "2026-11-30T11:00:00+0100",
+      "errors": [],
+      "warnings": []
     },
     {
       "id": "hicp_yoy_eu27",
-      "source": "Eurostat",
+      "source": "eurostat",
       "dataset": "prc_hicp_minr",
+      "role": "comparison",
+      "required": false,
       "ok": true,
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EU27_2020&coicop18=TOTAL&unit=RCH_A&sinceTimePeriod=2014-01",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EU27_2020&coicop18=TOTAL&unit=RCH_A&sinceTimePeriod=2013-01",
       "labels": {
         "freq": "Monthly",
         "unit": "Annual rate of change",
         "coicop18": "Total",
         "geo": "European Union - 27 countries (from 2020)"
       },
-      "n_obs": 154,
-      "first_obs": "2014-01",
+      "n_obs": 166,
+      "first_obs": "2013-01",
       "latest_obs": "2026-10",
       "latest_value": 4.0,
-      "status_flags": {},
-      "flagged_periods_recent": {},
-      "trailing_empty_periods": [],
-      "dataset_updated": "2026-11-18T11:00:00+0100",
-      "errors": []
+      "status_flags": {
+        "": 166
+      },
+      "source_last_updated": "2026-11-18T11:00:00+0100",
+      "errors": [],
+      "warnings": []
     },
     {
       "id": "unemployment_eu27",
-      "source": "Eurostat",
+      "source": "eurostat",
       "dataset": "une_rt_m",
+      "role": "comparison",
+      "required": false,
       "ok": true,
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=EU27_2020&s_adj=SA&age=TOTAL&sex=T&unit=PC_ACT&sinceTimePeriod=2014-01",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=EU27_2020&s_adj=SA&age=TOTAL&sex=T&unit=PC_ACT&sinceTimePeriod=2013-01",
       "labels": {
         "freq": "Monthly",
         "s_adj": "Seasonally adjusted data, not calendar adjusted data",
@@ -291,57 +332,45 @@
         "sex": "Total",
         "geo": "European Union - 27 countries (from 2020)"
       },
-      "n_obs": 153,
-      "first_obs": "2014-01",
+      "n_obs": 165,
+      "first_obs": "2013-01",
       "latest_obs": "2026-09",
       "latest_value": 6.2,
-      "status_flags": {},
-      "flagged_periods_recent": {},
-      "trailing_empty_periods": [
-        "2026-10"
-      ],
-      "dataset_updated": "2026-11-24T11:00:00+0100",
-      "errors": []
+      "status_flags": {
+        "": 165
+      },
+      "source_last_updated": "2026-11-24T11:00:00+0100",
+      "errors": [],
+      "warnings": [
+        "periods on source time axis not yet released: ['2026-10']"
+      ]
     },
     {
-      "id": "ecb_ron_per_eur",
-      "source": "ECB",
-      "dataset": "EXR/D.RON.EUR.SP00.A",
+      "id": "hicp_yoy_ro_archived",
+      "source": "eurostat",
+      "dataset": "prc_hicp_manr",
+      "role": "reference",
+      "required": false,
       "ok": true,
-      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.RON.EUR.SP00.A?startPeriod=2014-12-01&format=csvdata",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_manr?geo=RO&coicop=CP00&unit=RCH_A&sinceTimePeriod=2013-01",
       "labels": {
-        "title": "Romanian leu/Euro ECB reference exchange rate",
-        "unit": "RON",
-        "decimals": 4
+        "freq": "Monthly",
+        "unit": "Annual rate of change",
+        "coicop": "All-items HICP",
+        "geo": "Romania"
       },
-      "n_obs": 3071,
-      "first_obs": "2014-12-01",
-      "latest_obs": "2026-11-30",
-      "latest_value": 5.3445,
+      "n_obs": 156,
+      "first_obs": "2013-01",
+      "latest_obs": "2025-12",
+      "latest_value": 8.6,
       "status_flags": {
-        "A": 3071
+        "": 156
       },
-      "errors": []
-    },
-    {
-      "id": "ecb_usd_per_eur",
-      "source": "ECB",
-      "dataset": "EXR/D.USD.EUR.SP00.A",
-      "ok": true,
-      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2014-12-01&format=csvdata",
-      "labels": {
-        "title": "US dollar/Euro ECB reference exchange rate",
-        "unit": "USD",
-        "decimals": 4
-      },
-      "n_obs": 3071,
-      "first_obs": "2014-12-01",
-      "latest_obs": "2026-11-30",
-      "latest_value": 1.0894,
-      "status_flags": {
-        "A": 3071
-      },
-      "errors": []
+      "source_last_updated": "2026-02-06T23:00:00+0100",
+      "errors": [],
+      "warnings": [
+        "latest observation 2025-12 ended 334 days ago (threshold 160)"
+      ]
     }
   ]
 }
