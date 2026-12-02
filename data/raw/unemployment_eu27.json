@@ -3,7 +3,7 @@
  "class": "dataset",
  "label": "Unemployment by sex and age - monthly data",
  "source": "ESTAT",
- "updated": "2026-11-24T11:00:00+0100",
+ "updated": "2026-12-02T11:00:00+0100",
  "value": {
   "0": 11.7,
   "1": 11.7,
@@ -169,7 +169,8 @@
   "161": 6.2,
   "162": 6.2,
   "163": 6.2,
-  "164": 6.2
+  "164": 6.2,
+  "165": 6.2
  },
  "id": [
   "freq",
@@ -606,7 +607,7 @@
   "datastructure": {
    "id": "UNE_RT_M",
    "agencyId": "ESTAT",
-   "version": "158.1"
+   "version": "159.0"
   },
   "annotation": [
    {
@@ -639,15 +640,15 @@
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_DATA",
-    "date": "2026-11-24T11:00:00+0100"
+    "date": "2026-12-02T11:00:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_GLOBAL",
-    "date": "2026-11-24T11:00:00+0100"
+    "date": "2026-12-02T11:00:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_PLANNED",
-    "date": "2026-11-24T11:00:00+0100"
+    "date": "2026-12-02T11:00:00+0100"
    },
    {
     "type": "ESMS_HTML",
@@ -666,7 +667,7 @@
    },
    {
     "type": "OBS_COUNT",
-    "title": "759849"
+    "title": "761516"
    },
    {
     "type": "OBS_PERIOD_OVERALL_LATEST",
@@ -682,7 +683,7 @@
    },
    {
     "type": "UPDATE_DATA",
-    "date": "2026-11-24T11:00:00+0100"
+    "date": "2026-12-02T11:00:00+0100"
    },
    {
     "type": "UPDATE_FOOTNOTES",
@@ -700,9 +701,7 @@
    "unit": [],
    "sex": [],
    "geo": [],
-   "time": [
-    165
-   ]
+   "time": []
   }
  }
 }

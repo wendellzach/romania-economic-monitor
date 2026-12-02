@@ -3,7 +3,7 @@
  "class": "dataset",
  "label": "Gross domestic product (GDP) and main components (output, expenditure and income) - quarterly data",
  "source": "ESTAT",
- "updated": "2026-11-30T11:00:00+0100",
+ "updated": "2026-12-01T23:00:00+0100",
  "value": {
   "0": -3.1,
   "1": -1.5,
@@ -287,15 +287,15 @@
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_DATA",
-    "date": "2026-11-30T11:00:00+0100"
+    "date": "2026-12-02T04:19:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_GLOBAL",
-    "date": "2026-11-30T11:00:00+0100"
+    "date": "2026-12-02T04:19:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_PLANNED",
-    "date": "2026-11-30T11:00:00+0100"
+    "date": "2026-12-01T23:00:00+0100"
    },
    {
     "type": "ESMS_HTML",
@@ -314,7 +314,7 @@
    },
    {
     "type": "OBS_COUNT",
-    "title": "8417851"
+    "title": "8435897"
    },
    {
     "type": "OBS_PERIOD_OVERALL_LATEST",
@@ -330,7 +330,7 @@
    },
    {
     "type": "UPDATE_DATA",
-    "date": "2026-11-30T11:00:00+0100"
+    "date": "2026-12-01T23:00:00+0100"
    },
    {
     "type": "UPDATE_FOOTNOTES",
