@@ -3,7 +3,7 @@
  "class": "dataset",
  "label": "Production in industry - monthly data",
  "source": "ESTAT",
- "updated": "2026-11-19T11:00:00+0100",
+ "updated": "2026-12-03T11:00:00+0100",
  "value": {
   "0": 82.0,
   "1": 82.6,
@@ -192,7 +192,7 @@
   1,
   1,
   1,
-  165
+  166
  ],
  "dimension": {
   "freq": {
@@ -429,7 +429,8 @@
      "2026-06": 161,
      "2026-07": 162,
      "2026-08": 163,
-     "2026-09": 164
+     "2026-09": 164,
+     "2026-10": 165
     },
     "label": {
      "2013-01": "2013-01",
@@ -596,7 +597,8 @@
      "2026-06": "2026-06",
      "2026-07": "2026-07",
      "2026-08": "2026-08",
-     "2026-09": "2026-09"
+     "2026-09": "2026-09",
+     "2026-10": "2026-10"
     }
    }
   }
@@ -610,7 +612,7 @@
   "datastructure": {
    "id": "STS_INPR_M",
    "agencyId": "ESTAT",
-   "version": "176.1"
+   "version": "177.0"
   },
   "annotation": [
    {
@@ -643,15 +645,15 @@
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_DATA",
-    "date": "2026-11-19T11:00:00+0100"
+    "date": "2026-12-03T11:00:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_GLOBAL",
-    "date": "2026-11-19T11:00:00+0100"
+    "date": "2026-12-03T11:00:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_PLANNED",
-    "date": "2026-11-19T11:00:00+0100"
+    "date": "2026-12-03T11:00:00+0100"
    },
    {
     "type": "ESMS_HTML",
@@ -665,11 +667,11 @@
    },
    {
     "type": "OBS_COUNT",
-    "title": "12895123"
+    "title": "12895363"
    },
    {
     "type": "OBS_PERIOD_OVERALL_LATEST",
-    "title": "2026-09"
+    "title": "2026-10"
    },
    {
     "type": "OBS_PERIOD_OVERALL_OLDEST",
@@ -681,11 +683,11 @@
    },
    {
     "type": "UPDATE_DATA",
-    "date": "2026-11-19T11:00:00+0100"
+    "date": "2026-12-03T11:00:00+0100"
    },
    {
     "type": "UPDATE_STRUCTURE",
-    "date": "2026-10-27T11:00:00+0100"
+    "date": "2026-12-03T11:00:00+0100"
    }
   ],
   "status": {
@@ -700,7 +702,9 @@
    "s_adj": [],
    "unit": [],
    "geo": [],
-   "time": []
+   "time": [
+    165
+   ]
   }
  }
 }
