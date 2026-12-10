@@ -3,7 +3,7 @@
  "class": "dataset",
  "label": "Production in industry - monthly data",
  "source": "ESTAT",
- "updated": "2026-12-08T11:00:00+0100",
+ "updated": "2026-12-09T11:00:00+0100",
  "value": {
   "0": 82.0,
   "1": 82.6,
@@ -645,15 +645,15 @@
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_DATA",
-    "date": "2026-12-08T11:00:00+0100"
+    "date": "2026-12-09T11:00:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_GLOBAL",
-    "date": "2026-12-08T11:00:00+0100"
+    "date": "2026-12-09T11:00:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_PLANNED",
-    "date": "2026-12-08T11:00:00+0100"
+    "date": "2026-12-09T11:00:00+0100"
    },
    {
     "type": "ESMS_HTML",
@@ -667,7 +667,7 @@
    },
    {
     "type": "OBS_COUNT",
-    "title": "12899306"
+    "title": "12902222"
    },
    {
     "type": "OBS_PERIOD_OVERALL_LATEST",
@@ -683,7 +683,7 @@
    },
    {
     "type": "UPDATE_DATA",
-    "date": "2026-12-08T11:00:00+0100"
+    "date": "2026-12-09T11:00:00+0100"
    },
    {
     "type": "UPDATE_STRUCTURE",
