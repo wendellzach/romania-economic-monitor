@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "timezone": "UTC",
- "last_attempted_refresh_utc": "2026-12-16T07:18:34Z",
- "last_successful_refresh_utc": "2026-12-16T07:18:34Z",
+ "last_attempted_refresh_utc": "2026-12-16T22:30:14Z",
+ "last_successful_refresh_utc": "2026-12-16T22:30:14Z",
  "overall_status": "success",
  "trigger": "github-actions",
  "failed_required_series": [],
@@ -18,13 +18,13 @@
    "freq": "Q",
    "unit": "% change on same quarter of previous year",
    "request_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=RO&na_item=B1GQ&unit=CLV_PCH_SM&s_adj=SCA&sinceTimePeriod=2013-Q1",
-   "attempted_utc": "2026-12-16T07:18:34Z",
+   "attempted_utc": "2026-12-16T22:30:14Z",
    "errors": [],
    "warnings": [],
    "status": "ok",
    "data_source": "fresh",
-   "last_success_utc": "2026-12-16T07:18:34Z",
-   "source_last_updated": "2026-12-09T23:00:00+0100",
+   "last_success_utc": "2026-12-16T22:30:14Z",
+   "source_last_updated": "2026-12-16T23:00:00+0100",
    "labels": {
     "freq": "Quarterly",
     "unit": "Chain linked volumes, percentage change compared to same period in previous year",
@@ -53,14 +53,14 @@
    "freq": "M",
    "unit": "% annual rate of change",
    "request_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=RO&coicop18=TOTAL&unit=RCH_A&sinceTimePeriod=2013-01",
-   "attempted_utc": "2026-12-16T07:18:34Z",
+   "attempted_utc": "2026-12-16T22:30:14Z",
    "errors": [],
    "warnings": [
     "periods on source time axis not yet released: ['2026-11']"
    ],
    "status": "ok",
    "data_source": "fresh",
-   "last_success_utc": "2026-12-16T07:18:34Z",
+   "last_success_utc": "2026-12-16T22:30:14Z",
    "source_last_updated": "2026-12-01T11:00:00+0100",
    "labels": {
     "freq": "Monthly",
@@ -89,12 +89,12 @@
    "freq": "M",
    "unit": "% of labour force, ages 15-74",
    "request_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=RO&s_adj=SA&age=TOTAL&sex=T&unit=PC_ACT&sinceTimePeriod=2013-01",
-   "attempted_utc": "2026-12-16T07:18:34Z",
+   "attempted_utc": "2026-12-16T22:30:14Z",
    "errors": [],
    "warnings": [],
    "status": "ok",
    "data_source": "fresh",
-   "last_success_utc": "2026-12-16T07:18:34Z",
+   "last_success_utc": "2026-12-16T22:30:14Z",
    "source_last_updated": "2026-12-02T11:00:00+0100",
    "labels": {
     "freq": "Monthly",
@@ -125,13 +125,13 @@
    "freq": "M",
    "unit": "Index, 2021=100",
    "request_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?geo=RO&indic_bt=PRD&nace_r2=B-D&s_adj=SCA&unit=I21&sinceTimePeriod=2013-01",
-   "attempted_utc": "2026-12-16T07:18:34Z",
+   "attempted_utc": "2026-12-16T22:30:14Z",
    "errors": [],
    "warnings": [],
    "status": "ok",
    "data_source": "fresh",
-   "last_success_utc": "2026-12-16T07:18:34Z",
-   "source_last_updated": "2026-12-15T23:00:00+0100",
+   "last_success_utc": "2026-12-16T22:30:14Z",
+   "source_last_updated": "2026-12-16T23:00:00+0100",
    "labels": {
     "freq": "Monthly",
     "indic_bt": "Production (volume)",
@@ -140,15 +140,11 @@
     "unit": "Index, 2021=100",
     "geo": "Romania"
    },
-   "new_periods": [
-    "2026-10"
-   ],
-   "n_new_periods": 1,
-   "revised_periods": [
-    "2026-09"
-   ],
-   "n_revised_periods": 1,
-   "values_changed": true,
+   "new_periods": [],
+   "n_new_periods": 0,
+   "revised_periods": [],
+   "n_revised_periods": 0,
+   "values_changed": false,
    "n_obs": 166,
    "first_obs": "2013-01",
    "latest_obs": "2026-10",
@@ -165,12 +161,12 @@
    "freq": "A",
    "unit": "% of GDP",
    "request_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=RO&na_item=B9&sector=S13&unit=PC_GDP&sinceTimePeriod=2013",
-   "attempted_utc": "2026-12-16T07:18:34Z",
+   "attempted_utc": "2026-12-16T22:30:14Z",
    "errors": [],
    "warnings": [],
    "status": "ok",
    "data_source": "fresh",
-   "last_success_utc": "2026-12-16T07:18:34Z",
+   "last_success_utc": "2026-12-16T22:30:14Z",
    "source_last_updated": "2026-10-21T11:00:00+0200",
    "labels": {
     "freq": "Annual",
@@ -200,12 +196,12 @@
    "freq": "Q",
    "unit": "% of GDP",
    "request_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggdebt?geo=RO&na_item=GD&sector=S13&unit=PC_GDP&sinceTimePeriod=2013-Q1",
-   "attempted_utc": "2026-12-16T07:18:34Z",
+   "attempted_utc": "2026-12-16T22:30:14Z",
    "errors": [],
    "warnings": [],
    "status": "ok",
    "data_source": "fresh",
-   "last_success_utc": "2026-12-16T07:18:34Z",
+   "last_success_utc": "2026-12-16T22:30:14Z",
    "source_last_updated": "2026-11-12T23:00:00+0100",
    "labels": {
     "freq": "Quarterly",
@@ -235,12 +231,12 @@
    "freq": "D",
    "unit": "RON per 1 EUR",
    "request_url": "https://data-api.ecb.europa.eu/service/data/EXR/D.RON.EUR.SP00.A?startPeriod=2013-01-01&format=csvdata",
-   "attempted_utc": "2026-12-16T07:18:34Z",
+   "attempted_utc": "2026-12-16T22:30:14Z",
    "errors": [],
    "warnings": [],
    "status": "ok",
    "data_source": "fresh",
-   "last_success_utc": "2026-12-16T07:18:34Z",
+   "last_success_utc": "2026-12-16T22:30:14Z",
    "source_last_updated": null,
    "labels": {
     "title": "Romanian leu/Euro ECB reference exchange rate",
@@ -248,16 +244,16 @@
     "decimals": "4"
    },
    "new_periods": [
-    "2026-12-15"
+    "2026-12-16"
    ],
    "n_new_periods": 1,
    "revised_periods": [],
    "n_revised_periods": 0,
    "values_changed": true,
-   "n_obs": 3571,
+   "n_obs": 3572,
    "first_obs": "2013-01-02",
-   "latest_obs": "2026-12-15",
-   "latest_value": 5.3463,
+   "latest_obs": "2026-12-16",
+   "latest_value": 5.3471,
    "latest_status_flag": null
   },
   "ecb_usd_per_eur": {
@@ -270,12 +266,12 @@
    "freq": "D",
    "unit": "USD per 1 EUR",
    "request_url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2013-01-01&format=csvdata",
-   "attempted_utc": "2026-12-16T07:18:34Z",
+   "attempted_utc": "2026-12-16T22:30:14Z",
    "errors": [],
    "warnings": [],
    "status": "ok",
    "data_source": "fresh",
-   "last_success_utc": "2026-12-16T07:18:34Z",
+   "last_success_utc": "2026-12-16T22:30:14Z",
    "source_last_updated": null,
    "labels": {
     "title": "US dollar/Euro ECB reference exchange rate",
@@ -283,16 +279,16 @@
     "decimals": "4"
    },
    "new_periods": [
-    "2026-12-15"
+    "2026-12-16"
    ],
    "n_new_periods": 1,
    "revised_periods": [],
    "n_revised_periods": 0,
    "values_changed": true,
-   "n_obs": 3571,
+   "n_obs": 3572,
    "first_obs": "2013-01-02",
-   "latest_obs": "2026-12-15",
-   "latest_value": 1.0733,
+   "latest_obs": "2026-12-16",
+   "latest_value": 1.0704,
    "latest_status_flag": null
   },
   "exports_ro": {
@@ -305,13 +301,13 @@
    "freq": "M",
    "unit": "EUR million (FOB)",
    "request_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ext_st_27_2020msbec?geo=RO&stk_flow=EXP&indic_et=TRD_VAL&partner=WORLD&bclas_bec=TOTAL&sinceTimePeriod=2013-01",
-   "attempted_utc": "2026-12-16T07:18:34Z",
+   "attempted_utc": "2026-12-16T22:30:14Z",
    "errors": [],
    "warnings": [],
    "status": "ok",
    "data_source": "fresh",
-   "last_success_utc": "2026-12-16T07:18:34Z",
-   "source_last_updated": "2026-11-13T11:00:00+0100",
+   "last_success_utc": "2026-12-16T22:30:14Z",
+   "source_last_updated": "2026-12-16T11:00:00+0100",
    "labels": {
     "freq": "Monthly",
     "stk_flow": "Exports",
@@ -320,15 +316,19 @@
     "bclas_bec": "Total",
     "geo": "Romania"
    },
-   "new_periods": [],
-   "n_new_periods": 0,
-   "revised_periods": [],
-   "n_revised_periods": 0,
-   "values_changed": false,
-   "n_obs": 165,
+   "new_periods": [
+    "2026-10"
+   ],
+   "n_new_periods": 1,
+   "revised_periods": [
+    "2026-09"
+   ],
+   "n_revised_periods": 1,
+   "values_changed": true,
+   "n_obs": 166,
    "first_obs": "2013-01",
-   "latest_obs": "2026-09",
-   "latest_value": 9453.0,
+   "latest_obs": "2026-10",
+   "latest_value": 9714.1,
    "latest_status_flag": null
   },
   "imports_ro": {
@@ -341,13 +341,13 @@
    "freq": "M",
    "unit": "EUR million (CIF)",
    "request_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ext_st_27_2020msbec?geo=RO&stk_flow=IMP&indic_et=TRD_VAL&partner=WORLD&bclas_bec=TOTAL&sinceTimePeriod=2013-01",
-   "attempted_utc": "2026-12-16T07:18:34Z",
+   "attempted_utc": "2026-12-16T22:30:14Z",
    "errors": [],
    "warnings": [],
    "status": "ok",
    "data_source": "fresh",
-   "last_success_utc": "2026-12-16T07:18:34Z",
-   "source_last_updated": "2026-11-13T11:00:00+0100",
+   "last_success_utc": "2026-12-16T22:30:14Z",
+   "source_last_updated": "2026-12-16T11:00:00+0100",
    "labels": {
     "freq": "Monthly",
     "stk_flow": "Imports",
@@ -356,15 +356,19 @@
     "bclas_bec": "Total",
     "geo": "Romania"
    },
-   "new_periods": [],
-   "n_new_periods": 0,
-   "revised_periods": [],
-   "n_revised_periods": 0,
-   "values_changed": false,
-   "n_obs": 165,
+   "new_periods": [
+    "2026-10"
+   ],
+   "n_new_periods": 1,
+   "revised_periods": [
+    "2026-09"
+   ],
+   "n_revised_periods": 1,
+   "values_changed": true,
+   "n_obs": 166,
    "first_obs": "2013-01",
-   "latest_obs": "2026-09",
-   "latest_value": 12527.4,
+   "latest_obs": "2026-10",
+   "latest_value": 13409.5,
    "latest_status_flag": null
   },
   "gdp_real_yoy_eu27": {
@@ -377,13 +381,13 @@
    "freq": "Q",
    "unit": "% change on same quarter of previous year",
    "request_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=EU27_2020&na_item=B1GQ&unit=CLV_PCH_SM&s_adj=SCA&sinceTimePeriod=2013-Q1",
-   "attempted_utc": "2026-12-16T07:18:34Z",
+   "attempted_utc": "2026-12-16T22:30:14Z",
    "errors": [],
    "warnings": [],
    "status": "ok",
    "data_source": "fresh",
-   "last_success_utc": "2026-12-16T07:18:34Z",
-   "source_last_updated": "2026-12-09T23:00:00+0100",
+   "last_success_utc": "2026-12-16T22:30:14Z",
+   "source_last_updated": "2026-12-16T23:00:00+0100",
    "labels": {
     "freq": "Quarterly",
     "unit": "Chain linked volumes, percentage change compared to same period in previous year",
@@ -412,14 +416,14 @@
    "freq": "M",
    "unit": "% annual rate of change",
    "request_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EU27_2020&coicop18=TOTAL&unit=RCH_A&sinceTimePeriod=2013-01",
-   "attempted_utc": "2026-12-16T07:18:34Z",
+   "attempted_utc": "2026-12-16T22:30:14Z",
    "errors": [],
    "warnings": [
     "periods on source time axis not yet released: ['2026-11']"
    ],
    "status": "ok",
    "data_source": "fresh",
-   "last_success_utc": "2026-12-16T07:18:34Z",
+   "last_success_utc": "2026-12-16T22:30:14Z",
    "source_last_updated": "2026-12-01T11:00:00+0100",
    "labels": {
     "freq": "Monthly",
@@ -448,12 +452,12 @@
    "freq": "M",
    "unit": "% of labour force, ages 15-74",
    "request_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=EU27_2020&s_adj=SA&age=TOTAL&sex=T&unit=PC_ACT&sinceTimePeriod=2013-01",
-   "attempted_utc": "2026-12-16T07:18:34Z",
+   "attempted_utc": "2026-12-16T22:30:14Z",
    "errors": [],
    "warnings": [],
    "status": "ok",
    "data_source": "fresh",
-   "last_success_utc": "2026-12-16T07:18:34Z",
+   "last_success_utc": "2026-12-16T22:30:14Z",
    "source_last_updated": "2026-12-02T11:00:00+0100",
    "labels": {
     "freq": "Monthly",
@@ -484,14 +488,14 @@
    "freq": "M",
    "unit": "% annual rate of change",
    "request_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_manr?geo=RO&coicop=CP00&unit=RCH_A&sinceTimePeriod=2013-01",
-   "attempted_utc": "2026-12-16T07:18:34Z",
+   "attempted_utc": "2026-12-16T22:30:14Z",
    "errors": [],
    "warnings": [
     "latest observation 2025-12 ended 350 days ago (threshold 160)"
    ],
    "status": "ok",
    "data_source": "fresh",
-   "last_success_utc": "2026-12-16T07:18:34Z",
+   "last_success_utc": "2026-12-16T22:30:14Z",
    "source_last_updated": "2026-02-06T23:00:00+0100",
    "labels": {
     "freq": "Monthly",
@@ -514,9 +518,9 @@
  "derived": {
   "fx_daily": {
    "status": "ok",
-   "rows": 3571,
+   "rows": 3572,
    "first_period": "2013-01-02",
-   "latest_period": "2026-12-15"
+   "latest_period": "2026-12-16"
   },
   "fx_monthly": {
    "status": "ok",
@@ -533,12 +537,32 @@
   },
   "trade": {
    "status": "ok",
-   "rows": 165,
+   "rows": 166,
    "first_period": "2013-01",
-   "latest_period": "2026-09"
+   "latest_period": "2026-10"
   }
  },
  "recent_runs": [
+  {
+   "attempted_utc": "2026-12-16T22:30:14Z",
+   "trigger": "github-actions",
+   "status": "success",
+   "n_ok": 14,
+   "n_series": 14,
+   "failed_required": [],
+   "failed_optional": [],
+   "failed_derived": [],
+   "series_with_new_data": [
+    "ecb_ron_per_eur",
+    "ecb_usd_per_eur",
+    "exports_ro",
+    "imports_ro"
+   ],
+   "series_with_revisions": [
+    "exports_ro",
+    "imports_ro"
+   ]
+  },
   {
    "attempted_utc": "2026-12-16T07:18:34Z",
    "trigger": "github-actions",
