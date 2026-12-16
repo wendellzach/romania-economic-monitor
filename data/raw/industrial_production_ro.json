@@ -3,7 +3,7 @@
  "class": "dataset",
  "label": "Production in industry - monthly data",
  "source": "ESTAT",
- "updated": "2026-12-15T11:00:00+0100",
+ "updated": "2026-12-15T23:00:00+0100",
  "value": {
   "0": 82.0,
   "1": 82.6,
@@ -169,12 +169,13 @@
   "161": 92.8,
   "162": 91.6,
   "163": 93.1,
-  "164": 90.7
+  "164": 90.9,
+  "165": 90.8
  },
  "status": {
   "143": "p",
   "155": "p",
-  "164": "p"
+  "165": "p"
  },
  "id": [
   "freq",
@@ -645,15 +646,15 @@
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_DATA",
-    "date": "2026-12-15T11:00:00+0100"
+    "date": "2026-12-15T23:00:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_GLOBAL",
-    "date": "2026-12-15T11:00:00+0100"
+    "date": "2026-12-15T23:00:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_PLANNED",
-    "date": "2026-12-15T11:00:00+0100"
+    "date": "2026-12-15T23:00:00+0100"
    },
    {
     "type": "ESMS_HTML",
@@ -667,7 +668,7 @@
    },
    {
     "type": "OBS_COUNT",
-    "title": "12909388"
+    "title": "12909673"
    },
    {
     "type": "OBS_PERIOD_OVERALL_LATEST",
@@ -683,7 +684,7 @@
    },
    {
     "type": "UPDATE_DATA",
-    "date": "2026-12-15T11:00:00+0100"
+    "date": "2026-12-15T23:00:00+0100"
    },
    {
     "type": "UPDATE_STRUCTURE",
@@ -702,9 +703,7 @@
    "s_adj": [],
    "unit": [],
    "geo": [],
-   "time": [
-    165
-   ]
+   "time": []
   }
  }
 }
