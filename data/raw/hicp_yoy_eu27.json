@@ -3,7 +3,7 @@
  "class": "dataset",
  "label": "Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data",
  "source": "ESTAT",
- "updated": "2026-12-01T11:00:00+0100",
+ "updated": "2026-12-17T11:00:00+0100",
  "value": {
   "0": 2.0,
   "1": 1.9,
@@ -170,7 +170,8 @@
   "162": 3.0,
   "163": 3.2,
   "164": 3.8,
-  "165": 4.0
+  "165": 4.0,
+  "166": 3.7
  },
  "id": [
   "freq",
@@ -584,7 +585,7 @@
   "datastructure": {
    "id": "PRC_HICP_MINR",
    "agencyId": "ESTAT",
-   "version": "27.0"
+   "version": "28.0"
   },
   "annotation": [
    {
@@ -617,15 +618,15 @@
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_DATA",
-    "date": "2026-12-01T11:00:00+0100"
+    "date": "2026-12-17T11:00:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_GLOBAL",
-    "date": "2026-12-01T11:00:00+0100"
+    "date": "2026-12-17T11:00:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_PLANNED",
-    "date": "2026-12-01T11:00:00+0100"
+    "date": "2026-12-17T11:00:00+0100"
    },
    {
     "type": "ESMS_HTML",
@@ -639,7 +640,7 @@
    },
    {
     "type": "OBS_COUNT",
-    "title": "22578262"
+    "title": "22673877"
    },
    {
     "type": "OBS_PERIOD_OVERALL_LATEST",
@@ -655,7 +656,7 @@
    },
    {
     "type": "UPDATE_DATA",
-    "date": "2026-12-01T11:00:00+0100"
+    "date": "2026-12-17T11:00:00+0100"
    },
    {
     "type": "UPDATE_STRUCTURE",
@@ -667,9 +668,7 @@
    "unit": [],
    "coicop18": [],
    "geo": [],
-   "time": [
-    166
-   ]
+   "time": []
   }
  }
 }
