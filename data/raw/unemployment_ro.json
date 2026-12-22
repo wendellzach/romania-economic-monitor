@@ -3,7 +3,7 @@
  "class": "dataset",
  "label": "Unemployment by sex and age - monthly data",
  "source": "ESTAT",
- "updated": "2026-12-18T23:00:00+0100",
+ "updated": "2026-12-22T11:00:00+0100",
  "value": {
   "0": 8.5,
   "1": 8.8,
@@ -642,15 +642,15 @@
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_DATA",
-    "date": "2026-12-18T23:00:00+0100"
+    "date": "2026-12-22T11:00:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_GLOBAL",
-    "date": "2026-12-18T23:00:00+0100"
+    "date": "2026-12-22T11:00:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_PLANNED",
-    "date": "2026-12-18T23:00:00+0100"
+    "date": "2026-12-22T11:00:00+0100"
    },
    {
     "type": "ESMS_HTML",
@@ -669,7 +669,7 @@
    },
    {
     "type": "OBS_COUNT",
-    "title": "761678"
+    "title": "761732"
    },
    {
     "type": "OBS_PERIOD_OVERALL_LATEST",
@@ -685,7 +685,7 @@
    },
    {
     "type": "UPDATE_DATA",
-    "date": "2026-12-18T23:00:00+0100"
+    "date": "2026-12-22T11:00:00+0100"
    },
    {
     "type": "UPDATE_FOOTNOTES",
